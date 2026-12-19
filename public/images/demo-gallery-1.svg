@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#553825"/>
+      <stop offset="100%" stop-color="#24150C"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#g)"/>
+  <rect x="20" y="20" width="560" height="440" rx="18" fill="none" stroke="#E3BE67" stroke-opacity="0.35" stroke-width="1.5"/>
+  
+        <path d="M300 70 C350 150 420 230 430 330 C434 370 400 400 350 400 H250 C200 400 166 370 170 330 C180 230 250 150 300 70 Z" fill="#E3BE67" fill-opacity="0.16" stroke="#E3BE67" stroke-width="2.5"/>
+        <path d="M300 115 V400 M235 285 Q300 220 365 285" stroke="#E3BE67" stroke-width="2" fill="none"/>
+        
+  <text x="300" y="425" text-anchor="middle" fill="#E3BE67" font-family="Georgia, serif" font-size="22" letter-spacing="2">MOMEN PREWEDDING I</text>
+  <text x="300" y="448" text-anchor="middle" fill="#ffffff" fill-opacity="0.65" font-family="sans-serif" font-size="12" letter-spacing="3">GALLERY</text>
+</svg>

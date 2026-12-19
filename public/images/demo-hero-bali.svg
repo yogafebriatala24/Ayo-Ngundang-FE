@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A180D"/>
+      <stop offset="100%" stop-color="#1A0905"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#g)"/>
+  <rect x="20" y="20" width="560" height="440" rx="18" fill="none" stroke="#E6B84D" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M180 350H265V210L235 170L250 140L215 95L190 145L205 185L180 230V350Z" fill="#E6B84D" fill-opacity="0.16" stroke="#E6B84D" stroke-width="2.2"/>
+  <path d="M420 350H335V210L365 170L350 140L385 95L410 145L395 185L420 230V350Z" fill="#E6B84D" fill-opacity="0.16" stroke="#E6B84D" stroke-width="2.2"/>
+  <circle cx="300" cy="195" r="14" fill="#E6B84D" fill-opacity="0.3" stroke="#E6B84D" stroke-width="2"/>
+  <text x="300" y="415" text-anchor="middle" fill="#E6B84D" font-family="Georgia, serif" font-size="22" letter-spacing="2">PAWIWAHAN</text>
+  <text x="300" y="442" text-anchor="middle" fill="#ffffff" fill-opacity="0.65" font-family="sans-serif" font-size="12" letter-spacing="3">ADAT BALI</text>
+</svg>
